@@ -1,0 +1,1 @@
+Welcome to the WebCloudBasedApplications_Lab_Assignments wiki!
