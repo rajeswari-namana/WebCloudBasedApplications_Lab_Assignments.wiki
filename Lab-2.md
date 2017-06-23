@@ -15,7 +15,7 @@ To create a responsive mock up page without using bootstrap.
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/RwdWithoutBootstrap/smallScreen1.PNG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/RwdWithoutBootstrap/smallScreen2.PNG)
 
-### Task 1 B:
+### Task 1 b:
 To create a responsive mock up page using bootstrap.
 
 ### Screenshots:
