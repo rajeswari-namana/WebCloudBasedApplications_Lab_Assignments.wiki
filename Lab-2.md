@@ -1,12 +1,12 @@
-Task 1 a:
+### Task 1 a:
 To create a responsive mock up page without using bootstrap.
 
-Screenshots:
-Large Screen View:
+### Screenshots:
+### Large Screen View:
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/RwdWithoutBootstrap/fullScreen1.PNG)
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/RwdWithoutBootstrap/fullScreen2.PNG)
 
-Medium Screen View:
+### Medium Screen View:
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/RwdWithoutBootstrap/mediumScreen1.PNG)
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/RwdWithoutBootstrap/mediumScreen2.PNG)
@@ -60,6 +60,10 @@ Task 3:
 To creating a tic-tac-toe game.
 
 Screenshots:
+![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/TicTacToe/1.PNG)
+![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/TicTacToe/2.PNG)
+
+![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab2/Documentation/TicTacToe/3.PNG)
 
 
 
