@@ -7,6 +7,8 @@ Goal of the game: when same color blocks are in single row, that row should coll
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab4/Documentation/t2.png)
 
+#### Gained points when same color blocks in a row collapsed.
+
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab4/Documentation/t3.png)
 
 ![](https://raw.githubusercontent.com/rajeswari-namana/WebCloudBasedApplications_Lab_Assignments/master/Lab4/Documentation/t4.png)
